@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F6F4EF"/>
+  <text x="80" y="86" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="42" font-weight="700" fill="#1C2430">实验流程</text>
+  <text x="80" y="132" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="22" fill="#5E6A72">本轮只运行改写技能。两个实验并列报告，不合成一个总分。</text>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">
+    <rect x="80" y="180" width="400" height="250" rx="18" fill="#FFFFFF" stroke="#D9D3C8"/>
+    <text x="108" y="228" font-size="18" fill="#8A8175">01</text>
+    <text x="108" y="270" font-size="30" font-weight="700" fill="#1C2430">采集</text>
+    <text x="108" y="322" font-size="20" fill="#314049">问题保持原话</text>
+    <text x="108" y="358" font-size="20" fill="#314049">结构块锁定</text>
+    <text x="108" y="394" font-size="20" fill="#314049">正文单独保存</text>
+    <rect x="520" y="180" width="400" height="250" rx="18" fill="#FFFFFF" stroke="#D9D3C8"/>
+    <text x="548" y="228" font-size="18" fill="#8A8175">02</text>
+    <text x="548" y="270" font-size="30" font-weight="700" fill="#1C2430">洗净</text>
+    <text x="548" y="322" font-size="20" fill="#314049">只删除页面附件</text>
+    <text x="548" y="358" font-size="20" fill="#314049">事实和顺序不动</text>
+    <text x="548" y="394" font-size="20" fill="#314049">失败页不进入改写</text>
+    <rect x="960" y="180" width="400" height="250" rx="18" fill="#FFFFFF" stroke="#D9D3C8"/>
+    <text x="988" y="228" font-size="18" fill="#8A8175">03</text>
+    <text x="988" y="270" font-size="30" font-weight="700" fill="#1C2430">改写</text>
+    <text x="988" y="322" font-size="20" fill="#314049">八个开关，一次只开一个</text>
+    <text x="988" y="358" font-size="20" fill="#314049">六条事实约束锁死</text>
+    <text x="988" y="394" font-size="20" fill="#314049">未改写正文做对照</text>
+    <rect x="1400" y="180" width="440" height="250" rx="18" fill="#1F4B57"/>
+    <text x="1428" y="228" font-size="18" fill="#D5E4E4">04</text>
+    <text x="1428" y="270" font-size="30" font-weight="700" fill="#FFFFFF">质检</text>
+    <text x="1428" y="322" font-size="20" fill="#F3F7F7">自动检查</text>
+    <text x="1428" y="358" font-size="20" fill="#F3F7F7">双人复核</text>
+    <text x="1428" y="394" font-size="20" fill="#F3F7F7">不通过则进入退回表</text>
+  </g>
+  <path d="M480 305 H520 M920 305 H960 M1360 305 H1400" stroke="#1F4B57" stroke-width="3" fill="none"/>
+  <path d="M512 297 L528 305 L512 313 M952 297 L968 305 L952 313 M1392 297 L1408 305 L1392 313" fill="#1F4B57"/>
+  <path d="M1620 430 V500" stroke="#1F4B57" stroke-width="3"/>
+  <path d="M1612 492 L1620 508 L1628 492" fill="#1F4B57"/>
+  <rect x="80" y="530" width="860" height="420" rx="22" fill="#FFFFFF" stroke="#1F4B57" stroke-width="3"/>
+  <text x="116" y="590" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" fill="#1F4B57">材料给定</text>
+  <text x="116" y="646" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1C2430">给定候选，只换一页正文</text>
+  <text x="116" y="712" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#314049">来源引用率</text>
+  <text x="116" y="758" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#314049">内容贡献率</text>
+  <text x="116" y="804" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#314049">综合可见度</text>
+  <text x="116" y="868" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="22" fill="#8C4A3A">事实核验单独列表，不并进总分</text>
+  <rect x="980" y="530" width="860" height="420" rx="22" fill="#FFFFFF" stroke="#8C6A32" stroke-width="3"/>
+  <text x="1016" y="590" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" fill="#8C6A32">自行检索</text>
+  <text x="1016" y="646" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1C2430">不提供候选页面</text>
+  <text x="1016" y="720" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#314049">记录是否联网</text>
+  <text x="1016" y="766" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#314049">记录实际打开的地址</text>
+  <text x="1016" y="868" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="22" fill="#8C4A3A">没有打开记录，就不归因</text>
+  <text x="80" y="1010" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="22" fill="#5E6A72">点名题和未点名题分开。一个引擎一张表。本轮不训练模型。</text>
+</svg>
