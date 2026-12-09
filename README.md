@@ -4,6 +4,10 @@
 
 本轮只运行改写技能，不训练模型。
 
+![中文 GEO 框架总览：左侧为正文改写实验，右侧为后续改写模型训练流程](GEO-framework-overview.png)
+
+[查看高清原图](GEO-framework-overview.png) · [下载可编辑的 Draw.io 源图](GEO-framework-overview.drawio)
+
 ## 当前进度
 
 框架和口径已经对齐，实验还没有跑。题数、重复次数、引擎和入口都还空着，不能当成已经测出的结果。
@@ -26,6 +30,8 @@
 ├─ GEO-training-framework.md
 ├─ GEO-experiment-flow.svg
 ├─ GEO-training-flow.svg
+├─ GEO-framework-overview.png
+├─ GEO-framework-overview.drawio
 ├─ GEO-codex-prompt.md
 ├─ GEO-decisions-8.md
 ├─ GEO-Claude-brief.md
