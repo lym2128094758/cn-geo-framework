@@ -1,0 +1,25 @@
+{
+  "experiment": "run.json",
+  "work": "outputs/training",
+  "needs": {},
+  "skill_development_needs": [],
+  "switches": [],
+  "base_model": null,
+  "parameter_scale": null,
+  "adaptation": null,
+  "lora": null,
+  "device": null,
+  "learning_rate": null,
+  "epochs": null,
+  "patience": null,
+  "early_rule": "pass_rate_then_loss",
+  "max_tokens": null,
+  "generation_tokens": null,
+  "seed": null,
+  "metric": null,
+  "assessment": {
+    "engine": null,
+    "entry": null,
+    "repeats": null
+  }
+}
