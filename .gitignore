@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/data/
+/outputs/
+/run.json
+/training.json
+/rl.json
+*.safetensors
+*.pt
+*.pth
+/models/
+*.sqlite*

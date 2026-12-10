@@ -1,0 +1,43 @@
+{
+  "question_count": null,
+  "named_count": null,
+  "unnamed_count": null,
+  "k": 5,
+  "repeats": null,
+  "dates": [
+    null,
+    null
+  ],
+  "versions": {
+    "questions": null,
+    "pages": null,
+    "entities": null,
+    "skill": null,
+    "engines": null
+  },
+  "entity": null,
+  "aliases": [],
+  "intents": [],
+  "switches": [],
+  "review_fraction": null,
+  "objective": null,
+  "protected_facts": [
+    "support"
+  ],
+  "correction": null,
+  "tests": [],
+  "frequency": null,
+  "rewrite": {
+    "engine": null,
+    "entry": null,
+    "transport": null,
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "thinking": null
+  },
+  "answers": [],
+  "questions": "data/questions.jsonl",
+  "pages": "data/pages.jsonl",
+  "work": "outputs/run"
+}
